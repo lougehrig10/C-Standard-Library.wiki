@@ -14,33 +14,33 @@ We need some way of calculating cosine. There really isn't a formula for cosine,
 
 
 
-![](../assets/903afd002999c7a97792b71e37408a5b1.png?0.24622849344352327)  
+![](assets/903afd002999c7a97792b71e37408a5b1.png?0.24622849344352327)  
 
 So we need to keep our input values close to 0 so our estimate is close to cosine.
 
 Whats nice about angles is that eventually, they circle back on themselves. For instance, 0 radians is the same as 2π radians. This then means that cosine will repeat its pattern every 2π radians.
 
 
-![](../assets/903afd002999c7a97792b71e37408a5b2.png?0.5496389999480851)  
+![](assets/903afd002999c7a97792b71e37408a5b2.png?0.5496389999480851)  
 
 This is useful! Because cosine repeats itself every 2π, we just have to calculate from 0 to 2π and repeat the same pattern over and over again.
 
 
-![](../assets/903afd002999c7a97792b71e37408a5b3.png?0.3176738904031018)  
+![](assets/903afd002999c7a97792b71e37408a5b3.png?0.3176738904031018)  
 
 However, like we said in the beginning, our estimate works best the closer we are to 0. With this in mind, we should probably center our input around zero. So, instead of θ going from 0 to 2π, it will go from -π to π.
 
 
-![](../assets/903afd002999c7a97792b71e37408a5b4.png?0.30274201360225717)  
+![](assets/903afd002999c7a97792b71e37408a5b4.png?0.30274201360225717)  
 Much better! But we still got a problem. Near the end of our graph, our estimate is extremely bad. Can we do better? Of course we can! Another useful thing about circles is the fact that they are horizontally symmetrical. This means that we really only need half of cosine, and we can flip it upside down to get the other half.
 
 
-![](../assets/903afd002999c7a97792b71e37408a5b5.png?0.6629276302810156)  
+![](assets/903afd002999c7a97792b71e37408a5b5.png?0.6629276302810156)  
 
 So now we only have θ from -π/2 to π/2. And looking at the graph, we are pretty spot on!
 
 
-![](../assets/903afd002999c7a97792b71e37408a5b6.png?0.1292611970276063)  
+![](assets/903afd002999c7a97792b71e37408a5b6.png?0.1292611970276063)  
 
 So first, we have to figure out if we need to flip our estimation or not. It seems like we need to flip our estimation every π intervals, but starting at π/2. Mathematically, that would be
 
